@@ -1,0 +1,32 @@
+@if(visible){
+    <dialog id='submissionModal'>
+    <img loading="lazy" src="https://xxx.png" alt="Describe image here" width="400" height="400" @onclick =''>
+        <h1>title</h1>
+            <EditForm Modal='BookingModal' OnSubmit='HandleValidSubmit'>
+                <label for="Service">Service:</label>
+                    <select name="Service" id="Service">
+                        <option value="1">Service1</option>
+                        <option value="2">Service2</option>
+                        <option value="3">Service3</option>
+                    </select>
+                <label for="mail"> email: </label>
+                <input for="email" id='mail' name='mail' >
+                <button @onclick>submit</button>
+            </EditForm>
+        <button>close</button>
+    </dialog>
+}
+
+@code{
+
+    [Parameter]
+    public BookingModal BookingModal { get; set; } = new();
+
+    [Parameter]
+    public EventCallback<ContactFormModel> OnSubmit { get; set; }
+
+    private async Task HandleValidSubmit()
+    {
+        await OnSubmit.InvokeAsync(ContactModel);
+    }
+}
