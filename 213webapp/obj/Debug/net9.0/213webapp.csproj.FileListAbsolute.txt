@@ -76,3 +76,4 @@
 /Users/columsandford/Downloads/213/213WebApp/213webapp/obj/Debug/net9.0/213webapp.pdb
 /Users/columsandford/Downloads/213/213WebApp/213webapp/obj/Debug/net9.0/213webapp.genruntimeconfig.cache
 /Users/columsandford/Downloads/213/213WebApp/213webapp/obj/Debug/net9.0/ref/213webapp.dll
+/Users/columsandford/Downloads/213/213WebApp/213webapp/obj/Debug/net9.0/213webapp.sourcelink.json

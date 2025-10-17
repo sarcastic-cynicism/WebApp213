@@ -3,12 +3,12 @@ using System.ComponentModel.DataAnnotations;
 public class ContactModal
 {
     [Required]
-    public string Name {get; set; } = string.empty;
+    public string Name {get; set; } = string.Empty;
 
     [Required, EmailAddress]
-    public string Email {get; set; } = string.empty;
+    public string Email {get; set; } = string.Empty;
 
     [Required]
-    public string Message { get; set; } = string.empty
+    public string Message { get; set; } = string.Empty;
 
 }
