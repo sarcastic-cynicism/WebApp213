@@ -11,7 +11,7 @@ builder.Services.AddRazorComponents()
 var app = builder.Build();
 
 builder.Services.AddHttpClient<Calendar>{
-    BaseAddress = new Uri("https://api.apyhub.com/generate/ical/file");
+    client.BaseAddress = new Uri("https://api.apyhub.com/generate/ical/file");
 }
 
 // Configure the HTTP request pipeline.
